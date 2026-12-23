@@ -60,6 +60,7 @@ const Resume = (props) => {
     { label: "Work History", logoSrc: "work-history.svg" },
     { label: "Programming Skills", logoSrc: "programming-skills.svg" },
     { label: "Projects", logoSrc: "projects.svg" },
+    { label: "Training / Courses", logoSrc: "work-history.svg" },
     { label: "Interests", logoSrc: "interests.svg" },
   ];
 
@@ -147,14 +148,6 @@ const Resume = (props) => {
         subHeading={"Diploma in Engineering (Computer Technology)"}
         fromDate={"2009"}
         toDate={"2014"}
-      />
-      <ResumeHeading
-        heading={"Web Application Development - Dot Net"}
-        subHeading={"BASIS Institute of Technology & Management (BITM) — Training / Course"}
-      />
-      <ResumeHeading
-        heading={"DevOps & Cloud Engineering"}
-        subHeading={"bongodev.com — Training / Course"}
       />
     </div>,
     /* WORK EXPERIENCE */
@@ -280,6 +273,17 @@ const Resume = (props) => {
           toDate={proj.duration.toDate}
         />
       ))}
+    </div>,
+    /* TRAINING / COURSES */
+    <div className="resume-screen-container" key="training-courses">
+      <ResumeHeading
+        heading={"Web Application Development - Dot Net"}
+        subHeading={"BASIS Institute of Technology & Management (BITM)"}
+      />
+      <ResumeHeading
+        heading={"DevOps & Cloud Engineering"}
+        subHeading={"bongodev.com"}
+      />
     </div>,
     /* Interests */
     <div className="resume-screen-container" key="interests">
