@@ -64,40 +64,31 @@ const Resume = (props) => {
     { label: "Interests", logoSrc: "interests.svg" },
   ];
 
-  const programmingSkillsDetails = [
-    { skill: "C#", ratingPercentage: 85 },
-    { skill: "ASP.NET Core", ratingPercentage: 90 },
-    { skill: "Entity Framework", ratingPercentage: 88 },
-    { skill: "React JS", ratingPercentage: 85 },
-    { skill: "Next.js", ratingPercentage: 82 },
-    { skill: "TypeScript", ratingPercentage: 80 },
-    { skill: "SQL Server", ratingPercentage: 85 },
-    { skill: "MySQL", ratingPercentage: 80 },
-    { skill: "REST API", ratingPercentage: 85 },
-    { skill: "GraphQL", ratingPercentage: 82 },
-    { skill: "Apache Kafka", ratingPercentage: 78 },
-    { skill: "gRPC", ratingPercentage: 78 },
-    { skill: "Microservices", ratingPercentage: 82 },
-    { skill: "Docker", ratingPercentage: 85 },
-    { skill: "Dokploy", ratingPercentage: 80 },
-    { skill: "CI/CD", ratingPercentage: 80 },
-    { skill: "Kubernetes", ratingPercentage: 72 },
-    { skill: "AWS", ratingPercentage: 72 },
-    { skill: "Terraform", ratingPercentage: 70 },
-    { skill: "Linux", ratingPercentage: 82 },
-    { skill: "Shell Scripting", ratingPercentage: 75 },
-    { skill: "Prometheus", ratingPercentage: 70 },
-    { skill: "Grafana", ratingPercentage: 70 },
-    { skill: "Git & GitHub", ratingPercentage: 85 },
-  ];
-
-  const softSkillsDetails = [
-    { skill: "Problem Solving", ratingPercentage: 88 },
-    { skill: "Team Collaboration", ratingPercentage: 90 },
-    { skill: "Communication", ratingPercentage: 85 },
-    { skill: "Time Management", ratingPercentage: 83 },
-    { skill: "Adaptability", ratingPercentage: 87 },
-    { skill: "Critical Thinking", ratingPercentage: 85 },
+  const skillsByCategory = [
+    {
+      category: "Languages & Frameworks",
+      skills: ["C#", "JavaScript", "TypeScript", "ASP.NET Core", ".NET", "Entity Framework"],
+    },
+    {
+      category: "Frontend",
+      skills: ["React.js", "Next.js", "Tailwind CSS"],
+    },
+    {
+      category: "Backend & APIs",
+      skills: ["REST API", "GraphQL", "gRPC", "Apache Kafka", "Microservices", "LINQ"],
+    },
+    {
+      category: "Database",
+      skills: ["SQL Server", "MySQL", "Redis"],
+    },
+    {
+      category: "DevOps & Deployment",
+      skills: ["Docker", "Dokploy", "Kubernetes", "CI/CD", "AWS", "Terraform", "Ansible", "Linux", "Shell Scripting"],
+    },
+    {
+      category: "Monitoring & Tools",
+      skills: ["Prometheus", "Grafana", "ELK Stack", "Sentry", "Git", "GitHub", "Agile"],
+    },
   ];
 
   const projectsDetails = [
@@ -228,36 +219,18 @@ const Resume = (props) => {
       key="programming-skills"
     >
       <div className="skills-section-full">
-        <div className="skills-section-label">Skills</div>
-        <div className="skills-grid">
-          {programmingSkillsDetails.map((skill, index) => (
-            <div className="skill-parent" key={index}>
-              <div className="heading-bullet"></div>
-              <span>{skill.skill}</span>
-              <div className="skill-percentage">
-                <div
-                  style={{ width: skill.ratingPercentage + "%" }}
-                  className="active-percentage-bar"
-                ></div>
-              </div>
+        {skillsByCategory.map((group, index) => (
+          <div className="skill-category" key={index}>
+            <div className="skill-category-title">{group.category}</div>
+            <div className="skill-category-items">
+              {group.skills.map((skill, i) => (
+                <span className="skill-chip" key={i}>
+                  {skill}
+                </span>
+              ))}
             </div>
-          ))}
-        </div>
-        <div className="skills-section-label soft-skills-label">Soft Skills</div>
-        <div className="skills-grid">
-          {softSkillsDetails.map((skill, index) => (
-            <div className="skill-parent" key={index}>
-              <div className="heading-bullet"></div>
-              <span>{skill.skill}</span>
-              <div className="skill-percentage">
-                <div
-                  style={{ width: skill.ratingPercentage + "%" }}
-                  className="active-percentage-bar"
-                ></div>
-              </div>
-            </div>
-          ))}
-        </div>
+          </div>
+        ))}
       </div>
     </div>,
     /* PROJECTS */

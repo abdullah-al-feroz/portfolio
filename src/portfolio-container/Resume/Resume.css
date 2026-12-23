@@ -279,6 +279,47 @@
   color: #ff5823;
 }
 
+.skill-category {
+  margin-bottom: 14px;
+}
+
+.skill-category-title {
+  font-size: 13px;
+  font-family: "Poppins SemiBold";
+  color: #1f2235;
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 14px;
+}
+
+.skill-category-title::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  background-color: #ff5823;
+}
+
+.skill-category-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-chip {
+  font-size: 11px;
+  font-family: "Poppins SemiBold";
+  color: #1f2235;
+  background: #fff4f1;
+  border: 1px solid #ffb7a3;
+  border-radius: 14px;
+  padding: 4px 10px;
+  line-height: 1.4;
+}
+
 /* IPAD PRO RESPONSIVENESS */
 @media only screen and (max-width: 1110px) {
   .resume-card {
