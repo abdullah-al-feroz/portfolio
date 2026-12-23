@@ -87,7 +87,7 @@ const ContactMe = (props) => {
           <h2 className="title">
             {/* ✅ Replaced Typical with Typewriter */}
             <Typewriter
-              words={["Get in Touch 🤝"]}
+              words={["Get in Touch 🤝", "Let's Work Together"]}
               loop={true}
               cursor
               cursorStyle="_"

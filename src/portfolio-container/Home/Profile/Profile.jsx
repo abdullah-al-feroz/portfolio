@@ -41,13 +41,12 @@ const Profile = () => {
           <div className="profile-details-role">
             <span className="primary-text">
               <h1>
-                {/* ✅ Replaced Typical with Typewriter */}
                 <Typewriter
                   words={[
-                    "Full Stack Developer!💻",
-                    ".NET Developer",
-                    "Cross Platform Dev📱",
-                    "React.js / Next.js Developer📱",
+                    "Software Engineer",
+                    ".NET & React.js Developer",
+                    "DevOps Enthusiast",
+                    "Full Stack Developer",
                   ]}
                   loop={true}
                   cursor
@@ -59,7 +58,7 @@ const Profile = () => {
               </h1>
             </span>
             <span className="profile-role-tagline">
-              Knack of building applications with front and back end operations.
+              Knack of building scalable applications with front-end, back-end, and DevOps practices.
             </span>
           </div>
 

@@ -15,14 +15,14 @@ const AboutMe = (props) => {
     const fadeInSubscription = ScrollService.currentScreenFadeIn.subscribe(fadeInScreenHandler);
 
     const SCREEN_CONSTANTS = { 
-        description: "Software engineer with 4+ years of experience in building scalable web applications using .NET Core and React.js. Skilled in designing ERP and POS systems with microservices, Kafka, and gRPC for high-performance enterprise solutions. Strong background in API development, database optimization, and modern frontend frameworks like Next.js and TypeScript. Passionate about delivering secure, efficient, and user-friendly applications that solve real-world business challenges. Dedicated professional with a B.Sc. in Computer Science, eager to contribute expertise and innovation to forward-thinking organizations.",
+        description: "Driven software engineer with 5+ years of experience in developing web applications, specializing in .NET and React.js. Experienced in building ERP and POS systems with microservices, Kafka, and gRPC for high-performance enterprise solutions. Strong in API development, database optimization, and modern frontend frameworks like Next.js and TypeScript. Hands-on DevOps experience deploying applications on VPS servers using Docker and Dokploy, with a passion for delivering secure, efficient, and user-friendly solutions.",
         highlights: {
             bullets: [
-                "Software engineer skilled in .NET Core and React.js",
+                "5+ years building web apps with .NET Core & React.js",
                 "Experienced in ERP and POS system development",
-                "Strong in API design and database optimization",
-                "Frontend expertise with Next.js and TypeScript",
-                "Focused on building secure, scalable applications"
+                "Strong in API design, microservices & database optimization",
+                "Hands-on DevOps with Docker, Dokploy & CI/CD",
+                "Focused on secure, scalable, high-performance solutions"
            ],
            heading: "Here are a Few Highlights:"
         }

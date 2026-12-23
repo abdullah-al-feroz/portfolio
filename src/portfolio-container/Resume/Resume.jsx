@@ -72,8 +72,9 @@ const Resume = (props) => {
     { skill: "TypeScript", ratingPercentage: 80 },
     { skill: "SQL Server", ratingPercentage: 85 },
     { skill: "MySQL", ratingPercentage: 80 },
-    { skill: "HTML", ratingPercentage: 80 },
-    { skill: "CSS3 / Tailwind / Bootstrap", ratingPercentage: 80 },
+    { skill: "REST API / GraphQL", ratingPercentage: 85 },
+    { skill: "Kafka / gRPC / Microservices", ratingPercentage: 80 },
+    { skill: "Docker / CI/CD / DevOps", ratingPercentage: 82 },
     { skill: "Git & GitHub", ratingPercentage: 85 },
   ];
 
@@ -92,15 +93,15 @@ const Resume = (props) => {
       link: "https://limtecherp.com/",
       duration: { fromDate: "2025", toDate: "2026" },
       description:
-        "A secure ERP system built to manage supply chain and HR operations. It supports real-time inventory tracking, vendor management, payroll, and performance monitoring. Using microservices, Kafka, and gRPC, the system ensures scalability, fast communication, and smooth workflows for businesses",
-      subHeading: "Technologies Used: .NET Core, React JS, Bootstrap, Kafka, gRPC",
+        "A modern ERP system powered by .NET microservices, Apache Kafka, and gRPC for secure, scalable enterprise operations. Includes supply chain modules for real-time inventory and procurement, HR modules for employee management, payroll and performance tracking, and accounts modules with chart of accounts, ledger, vouchers, and financial reports.",
+      subHeading: "Technologies Used: .NET Core, Kafka, gRPC, Microservices",
     },
     {
       title: "PocketX (POS System)",
       link: "https://dev.pocketx.app/",
       duration: { fromDate: "2024", toDate: "2025" },
       description:
-        "A modern POS solution built to simplify sales and inventory management for both online and in-store operations. It features a responsive UI with Next.js, seamless backend integration using .NET Core, and core modules for sales, purchase, inventory, and customer loyalty programs. Designed to improve efficiency and enhance customer experience with smooth data flow and scalable architecture",
+        "A modern POS solution built to simplify sales and inventory management for both online and in-store operations. Features a responsive Next.js UI, seamless .NET Core backend integration, and core modules for sales, purchase, inventory, and customer loyalty programs.",
       subHeading: "Technologies Used: .NET Core, Next.js, GraphQL",
     },
     {
@@ -108,8 +109,8 @@ const Resume = (props) => {
       link: "https://erp-dev.xeonsoftware.com/",
       duration: { fromDate: "2020", toDate: "2024" },
       description:
-        "An ERP solution built to automate HR and business processes. It includes modules for employee management, leave tracking, movement, asset, and contact book. The system integrates backend services with .NET Core and GraphQL for smooth data flow, while React.js ensures a responsive and user-friendly interface. Designed to improve workflow efficiency and coordination across departments.",
-      subHeading: "Technologies Used: .NET Core, React.js, GraphQL.",
+        "An ERP solution built to automate HR and business processes. Includes employee management, leave, movement, asset, and contact book modules, with .NET Core and GraphQL backend services and a responsive React.js interface for smooth cross-department workflows.",
+      subHeading: "Technologies Used: .NET Core, React.js, GraphQL",
     },
   ];
 
@@ -118,21 +119,23 @@ const Resume = (props) => {
     <div className="resume-screen-container" key="education">
       <ResumeHeading
         heading={"Bangladesh University of Business & Technology"}
-        subHeading={"B.Sc. In Computer Science & Engineering"}
+        subHeading={"B.Sc. in Computer Science & Engineering"}
         fromDate={"2015"}
         toDate={"2019"}
       />
       <ResumeHeading
         heading={"Kushtia Polytechnic Institute"}
-        subHeading={"Diploma in Engineering"}
+        subHeading={"Diploma in Engineering (Computer Technology)"}
         fromDate={"2009"}
         toDate={"2014"}
       />
       <ResumeHeading
-        heading={"High School "}
-        subHeading={"Bheramara pilot high school"}
-        fromDate={"2007"}
-        toDate={"2009"}
+        heading={"Web Application Development - Dot Net"}
+        subHeading={"BASIS Institute of Technology & Management (BITM) — Training / Course"}
+      />
+      <ResumeHeading
+        heading={"DevOps & Cloud Engineering"}
+        subHeading={"bongodev.com — Training / Course"}
       />
     </div>,
     /* WORK EXPERIENCE */
@@ -141,30 +144,34 @@ const Resume = (props) => {
         <div className="experience-container">
           <ResumeHeading
             heading={"Xeon Technology Ltd"}
-            subHeading={"FULL STACK SOFTWARE ENGINEER"}
+            subHeading={"SOFTWARE ENGINEER"}
             fromDate={"2021"}
-            toDate={"2025"}
+            toDate={"2024"}
           />
           <div className="experience-description">
             <span className="resume-description-text">
-              Previously worked as a Software Engineer at Xeon Technology Ltd.
+              Previously worked as a Software Engineer at Xeon Technology Ltd, Mirpur-10, Dhaka.
             </span>
           </div>
           <div className="experience-description">
             <span className="resume-description-text">
-              - Developed ERP web applications with .NET Core and React.js to improve scalability.
+              - Developed web applications using .NET Web API and React, improving scalability and user experience.
             </span>
             <br />
             <span className="resume-description-text">
-              - Built and integrated REST and GraphQL APIs for smooth data flow across modules.{" "}
+              - Developed new features and enhancements using React and TypeScript.{" "}
             </span>
             <br />
             <span className="resume-description-text">
-              - Collaborated with cross-functional teams to deliver new features and enhance workflows.{" "}
+              - Implemented REST APIs to connect the application to backend services.{" "}
             </span>
             <br />
             <span className="resume-description-text">
-              - Debugged and resolved application issues, enhancing performance and user experience.
+              - Collaborated with cross-functional teams to ensure timely delivery of project milestones.
+            </span>
+            <br />
+            <span className="resume-description-text">
+              - Debugged and resolved application issues to improve user experience.
             </span>
             <br />
           </div>
@@ -173,30 +180,30 @@ const Resume = (props) => {
         <div className="experience-container">
           <ResumeHeading
             heading={"Limerick Resources Ltd"}
-            subHeading={"FULL STACK SOFTWARE ENGINEER"}
+            subHeading={"SOFTWARE ENGINEER"}
             fromDate={"2025"}
             toDate={"Present"}
           />
           <div className="experience-description">
             <span className="resume-description-text">
-              Currently working as a Software Engineer at Limerick Resources Ltd.
+              Currently working as a Software Engineer at Limerick Resources Ltd, Mohammadpur, Dhaka.
             </span>
           </div>
           <div className="experience-description">
             <span className="resume-description-text">
-              - Designed and developed a secure ERP system using .NET Core and microservices.
+              - Designed and developed a secure and scalable ERP system using .NET Core.
             </span>
             <br />
             <span className="resume-description-text">
-              - Enhanced API performance, reducing response time by 30% through caching and query optimization.{" "}
+              - Implemented efficient database interactions with Entity Framework, ensuring optimized transaction handling.{" "}
             </span>
             <br />
             <span className="resume-description-text">
-              - Collaborated with cross-functional teams to deliver new features and enhance workflows.{" "}
+              - Enhanced API performance, reducing response time by 30% through Redis caching and query optimization.{" "}
             </span>
             <br />
             <span className="resume-description-text">
-              - Delivered high-performance enterprise solutions leveraging Kafka and gRPC for seamless communication.
+              - Independently deployed the ERP project (limtecherp.com) on a VPS server using Docker and Dokploy with CI/CD.
             </span>
             <br />
           </div>
