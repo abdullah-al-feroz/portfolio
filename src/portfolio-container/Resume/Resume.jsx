@@ -72,9 +72,21 @@ const Resume = (props) => {
     { skill: "TypeScript", ratingPercentage: 80 },
     { skill: "SQL Server", ratingPercentage: 85 },
     { skill: "MySQL", ratingPercentage: 80 },
-    { skill: "REST API / GraphQL", ratingPercentage: 85 },
-    { skill: "Kafka / gRPC / Microservices", ratingPercentage: 80 },
-    { skill: "Docker / CI/CD / DevOps", ratingPercentage: 82 },
+    { skill: "REST API", ratingPercentage: 85 },
+    { skill: "GraphQL", ratingPercentage: 82 },
+    { skill: "Apache Kafka", ratingPercentage: 78 },
+    { skill: "gRPC", ratingPercentage: 78 },
+    { skill: "Microservices", ratingPercentage: 82 },
+    { skill: "Docker", ratingPercentage: 85 },
+    { skill: "Dokploy", ratingPercentage: 80 },
+    { skill: "CI/CD", ratingPercentage: 80 },
+    { skill: "Kubernetes", ratingPercentage: 72 },
+    { skill: "AWS", ratingPercentage: 72 },
+    { skill: "Terraform", ratingPercentage: 70 },
+    { skill: "Linux", ratingPercentage: 82 },
+    { skill: "Shell Scripting", ratingPercentage: 75 },
+    { skill: "Prometheus", ratingPercentage: 70 },
+    { skill: "Grafana", ratingPercentage: 70 },
     { skill: "Git & GitHub", ratingPercentage: 85 },
   ];
 
@@ -88,6 +100,13 @@ const Resume = (props) => {
   ];
 
   const projectsDetails = [
+    {
+      title: "Rongta RLS 1100 Scale Integration",
+      duration: { fromDate: "2026", toDate: "2026" },
+      description:
+        "Integrated the Rongta RLS 1100 weighing scale with a modern web solution using React.js and .NET 8. Enabled direct device communication via vendor DLL (P/Invoke), automatic network discovery/IP configuration, real-time sales data sync every 30 seconds, VAT handling, and automatic order/transaction ID generation with structured logging for reliability.",
+      subHeading: "Technologies Used: React.js, ASP.NET Core .NET 8, EF Core, SQL, Native DLL Integration (P/Invoke)",
+    },
     {
       title: "Limtech ERP",
       link: "https://limtecherp.com/",
